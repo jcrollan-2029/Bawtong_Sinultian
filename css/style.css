@@ -1,0 +1,583 @@
+/* ------------------------------------------- */
+/* 1. Base Container & Global Resets */
+/* ------------------------------------------- */
+
+@font-face {
+  font-family: 'kundiman'; /* Use quotes for the font name */
+  src: url("../fonts/KundimanDisplaySeriousStudio.otf") format('opentype'); /* Specify the format */
+  font-weight: normal; /* Ensure default weight is set */
+  font-style: normal; /* Ensure default style is set */
+  font-display: swap; /* Recommended for performance */
+}
+
+@font-face {
+  font-family: 'crimsonpro'; /* Use quotes for the font name */
+  src: url("../fonts/CrimsonPro-VariableFont_wght.ttf") format('truetype'); /* Specify the format */
+  font-weight: normal; /* Ensure default weight is set */
+  font-style: normal; /* Ensure default style is set */
+  font-display: swap; /* Recommended for performance */
+}
+
+@font-face {
+  font-family: 'baybayinsisil'; /* Use quotes for the font name */
+  src: url("../fonts/baybayinsisil.ttf") format('truetype'); /* Specify the format */
+  font-weight: normal; /* Ensure default weight is set */
+  font-style: normal; /* Ensure default style is set */
+  font-display: swap; /* Recommended for performance */
+}
+
+
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.header-1 {
+    background-color: #691d1d;
+}
+.pagefooter {
+	background-color: #691d1d;
+	padding-bottom: 10px; /* Adjust this to match your footer's height */
+}
+
+.pagefooter a{
+	color: #fff7de;
+}
+
+.header-1 .container {
+   
+    padding: 10px 20px;
+    
+    overflow: hidden; 
+}
+
+.brand-group {
+
+    float: left; 
+    
+    line-height: 50px; 
+    white-space: nowrap; 
+}
+
+.header-1 .container .logo {
+   
+    vertical-align: middle; 
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+
+.brand-group h2 {
+  
+    display: inline-block; 
+    vertical-align: middle; 
+    margin: 0 0 0 10px; 
+    font-size: 2.5em;
+    text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4); 
+	font-family: kundiman; /* use font */
+    margin: 0;
+    font-size: 2.5em;
+    
+    background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav {
+   
+    float: left;
+    
+    padding-top: 5px; 
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff7de;
+    display: inline-block;
+    padding: 10px 15px;
+    font-size: 1.5em;
+    transition: background-color 0.2s;
+    font-family: crimsonpro;
+    
+    margin-right: 10px; 
+}
+
+nav a:hover {
+    background-color: #4e1616;
+    border-radius: 4px;
+}
+
+.search-wrapper {
+    float: right; 
+}
+
+.search-form {
+    display: block;
+    border-radius: 40px;
+    overflow: hidden;
+    background-color: #eed5b2;
+    /* Ensure the container collapses around floated children */
+    height: auto; 
+    width: auto;
+    display: table; /* Shrink to fit content */
+}
+
+#searchtextplaceholder{
+	text-decoration: none;
+    display: inline-block;
+    padding: 10px 15px; 
+	font-size: 1.7em;
+}
+
+.search-input {
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    outline: none;
+    height: 15px;
+    width: 300px;
+    background-color: #eed5b2;
+    /* ADDED */
+    float: left;
+}
+
+.search-input::placeholder {
+    color: #731919;
+	font-family: crimsonpro;
+    opacity: 1; 
+}
+
+.search-button {
+    background-image: url(../images/searchmaroon.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 80%;
+    width: 30px;
+    height: 30px; /* Adjusted to match input padding+height if needed */
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    /* ADDED */
+    float: left; 
+    /* Fix alignment manually since align-items is gone */
+    margin-top: 1px; 
+}
+
+.lining {
+	background-image: url("../images/lining.png");
+    height: 40px;    
+    background-size: auto 40px;    
+    background-repeat: repeat-x; 
+    background-position: top left;
+    margin: 0;
+    padding: 0; 
+    width: 100%; 
+}
+
+.lining p {
+    margin: 0; 
+    padding: 0; 
+    font-size: 0;
+    line-height: 0; 
+}
+.titlesection{
+	
+    --s: 60px;
+	--c1: #651616;
+	--c2: #7d2617;
+	--c3: #85342c;
+	
+	--_s: calc(2*var(--s)) calc(2*var(--s));
+	--_g1: var(--_s) conic-gradient(at calc(500%/6) 50%,var(--c3) 25%,#0000 0);
+	--_g2: var(--_s) conic-gradient(at calc(200%/3) 50%,var(--c2) 25%,#0000 0);
+	background:
+		var(--s) var(--s)/var(--_g1),0 0/var(--_g1),
+		var(--s) var(--s)/var(--_g2),0 0/var(--_g2),
+		repeating-conic-gradient(var(--c1) 0 25%,#0000 0 50%) 0 0/var(--_s),
+		linear-gradient(var(--c1) calc(100%/3),var(--c2) 0 calc(200%/3),var(--c3) 0)
+		0 0/var(--s) var(--s);
+
+	/* Centering Logic: Display Table */
+	height: 500px;
+	display: table;
+	width: 100%;
+	padding: 50px;
+	box-sizing: border-box; 
+}
+
+/* --- THE FIX: Centering the Logo and Text together --- */
+#titlecontainer {
+    display: table-cell;
+	vertical-align: middle;
+	text-align: center;
+	margin: 0;
+}
+
+#titlelogo{
+    width: 300px;
+	height: 300px;
+	margin: 0 auto;
+	display: block;
+	background-color: rgba(78, 22, 22, 0.1); /* Just for visibility */
+	border-radius: 50%;
+	margin-bottom: 20px;
+	box-shadow: 0 0 20px rgba(0,0,0,0.9);
+}
+#titlename{
+	font-family: baybayinsisil;
+	font-size: clamp(3em, 8vw, 6em); /* Increased font size for impact */
+	text-align:center;
+	margin: 0;
+	background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	text-shadow: 4px 4px 0px rgba(255, 218, 106, 0.4); /* Thicker shadow */
+}
+
+body{
+	
+    --s: 125px;
+    --c1: #7c2617;
+    --c2: #85342c;
+    --_g: var(--c1) 90deg,var(--c2) 0 135deg,#0000 0;
+    background:
+		conic-gradient(from -45deg at calc(100%/3) calc(100%/3) ,var(--c1) 90deg,#0000 0 ),
+		conic-gradient(from -135deg at calc(100%/3) calc(2*100%/3),var(--_g)),
+		conic-gradient(from 135deg at calc(2*100%/3) calc(2*100%/3),var(--_g)),
+		conic-gradient(from 45deg at calc(2*100%/3) calc(100%/3) ,var(--_g),var(--c1) 0 225deg,var(--c2) 0);
+    background-size: var(--s) var(--s);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+#subtitlename {
+	text-align: center;
+	margin: 20px 0 0 0;
+	font-size: clamp(2em, 5vw, 4em);
+	font-family: kundiman;
+	background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
+	text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4);
+}
+
+.lining {
+	background-image: url("../images/lining.png");
+    
+    /* 1. Crucial: Set the height of the container */
+    height: 40px; /* Use the exact height you want the pattern to fit */
+    
+    /* 2. FIX: Set background-size to the desired height and 'auto' for width. 
+       This scales the image to 40px high while maintaining its original aspect ratio. */
+    background-size: auto 40px; 
+    
+    /* 3. Re-enable horizontal repetition */
+    background-repeat: repeat-x; 
+    
+    /* 4. Ensure repetition starts cleanly */
+    background-position: top left;
+    
+    /* Remove any margins/padding the container might inherit */
+    margin: 0;
+    padding: 0;
+    
+    width: 100%; 
+}
+
+.lining p {
+    /* Hides the placeholder text (the periods) */
+    margin: 0; 
+    padding: 0; 
+    font-size: 0;
+    line-height: 0; 
+}
+
+#messagecontainer {
+    background-image: linear-gradient(to bottom, #f1d894, #8b1e1f);
+
+    display: block;
+    text-align: center; 
+    
+    margin: 0;
+    padding: 100px;
+}
+#messagecontainer h2{
+    font-size: 2.5em;
+	font-family: crimsonpro;
+    
+    /* Text Gradient Effect */
+    background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+article{
+	padding:20px;
+}
+article header h1, article div div h2, h3{
+	text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4); 
+	font-family: kundiman; /* use font */
+    margin: 0;
+    font-size: 2.5em;
+    
+    /* Text Gradient Effect */
+    background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+}
+
+article ul li div h5{
+	text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4); 
+	font-family: kundiman; /* use font */
+    margin: 0;
+    font-size: 1.5em;
+    
+    /* Text Gradient Effect */
+    background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+}
+
+article p{
+	font-size: 1.5em;
+	text-decoration: none;
+    color: #fff7de;
+    display: inline-block;
+    padding: 10px 15px; /* Adds padding around the link text */
+	font-size: 1.5em;
+	font-family: baybayinsisil;
+}
+
+#center {
+	text-align: center;
+}
+
+
+
+/* 1. STABLE ANCHOR (The Hover Area) */
+.translationanchor {
+    /* Set dimensions large enough to contain the longest text in the largest font */
+    /* Adjust these values to prevent flicker */
+    min-width: 180px; 
+    min-height: 50px; 
+    display: inline-block; /* Allows it to wrap content while having min-size */
+    
+    /* We use 'relative' positioning so the child element can be positioned relative to this box */
+    position: relative; 
+    
+    /* Optional: Clean up padding/margin */
+   
+}
+
+/* 2. TRANSLATABLE TEXT (The Content) */
+.translatable {
+    /* Base Font: Baybayin */
+    font-family: baybayinsisil; 
+    font-size: 1.5em;
+    color: #fff7de;
+    
+    /* Add the base border style */
+    border-bottom: 2px solid transparent; 
+    
+    /* Transition the animatable properties */
+    transition: color 0.3s ease-in-out, 
+                border-bottom-color 0.3s ease-in-out,
+                transform 0.3s ease-in-out; /* Add 'transform' for the slide effect */
+}
+
+/* 3. HOVER EFFECT: Target the child when the parent is hovered */
+.translationanchor:hover .translatable {
+    /* FONT SWAP (Instantaneous) */
+    font-family: crimsonpro; 
+    
+    /* VISUAL ANIMATION (Smooth 0.3s Transition) */
+    
+    /* Smoothly change the text color */
+    color: #ffda6a;
+    
+    /* Smoothly animate the border color */
+    border-bottom-color: #ff9800; 
+    
+    /* Add a smooth slide/translation effect */
+    /* This moves the text 3 pixels to the right, giving a 'shift' appearance */
+    transform: translateX(3px); 
+}
+
+.button-container {
+	text-align: center;
+    padding: 40px;
+}
+.button {
+    text-decoration: none;
+    font-size: 1em;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.button-outlined {
+    background-color: transparent;
+    color: #eed5b2; 
+    border: 2px solid #eed5b2;
+}
+
+.advocacy-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    
+    /* ADDED: Standard Centering */
+    display: block;
+    text-align: center;
+    padding: 10px 0;
+    
+    /* Fix for inline-block whitespace gaps */
+    font-size: 0; 
+}
+
+.advocacy-list li::before {
+	content: counter(list-counter) ".";
+	font-weight: bold;
+	text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4); 
+	font-size: 1.5em;
+	margin-right: 10px;
+	background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+	position: absolute;
+	top: 0;
+	left: -20px;
+}
+
+.advocacy-list h2, .devname{
+	text-shadow: 2px 2px 0px rgba(255, 218, 106, 0.4); 
+	font-family: kundiman; /* use font */
+    margin: 0;
+    font-size: 2.5em;
+    
+    /* Text Gradient Effect */
+    background-image: linear-gradient(to bottom, #ffda6a, #fff7de);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+}
+
+.advocacy-list li {
+    /* REMOVED: width: 22% (kept below), min-width (kept below) */
+    
+    /* ADDED: Inline Block allows them to sit next to each other and respect text-align: center */
+    display: inline-block;
+    vertical-align: top;
+    
+    /* Reset font size because parent is 0 */
+    font-size: 1rem; 
+    
+    width: 22%;
+    white-space: normal;
+    margin: 0 1%;
+    padding: 15px;
+    counter-increment: list-counter;
+    position: relative;
+    min-width: 200px;
+    
+    /* Ensure padding doesn't break width calculations */
+    box-sizing: border-box; 
+}
+.aboutdev{
+	float: left; /* Essential: Makes the elements sit next to each other */
+	box-sizing: border-box; /* Ensures padding/border are inside the width */
+	margin-bottom: 24px; /* Space between rows */
+	padding-left: 12px;
+	padding-right: 12px;
+	height:20px;
+	
+	/* Default: Full width on small screens (stacking) */
+	width: 100%; 
+}
+#image-list {
+
+    display: block;
+    list-style: none;
+    padding: 0;
+    margin: 0 -12px; /* Negative margin to offset the padding on items */
+    
+    /* Clearfix: Ensures container wraps around floated children */
+    overflow: hidden; 
+    text-align: center; /* Optional: centers the last row if using inline-block, but floats align left */
+}
+
+.aboutdev {
+    /* REMOVED: width calculations handled below */
+    
+    /* ADDED: Floating layout */
+    float: left; 
+    display: block;
+    
+    box-sizing: border-box;
+    margin-bottom: 24px;
+    
+    /* Replaces the 'gap' property */
+    padding-left: 12px;
+    padding-right: 12px;
+    
+    height: auto; /* Changed from fixed 20px so images fit */
+    width: 100%;
+}
+
+/* Image Resizing */
+.aboutdev img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    
+    /* ALIGNMENT FIX */
+    display: block;    /* Makes the image behave like a box */
+    margin: 0 auto;    /* 0 top/bottom, Auto left/right = Centers the box */
+}
+
+/* Tablet/Small Screens (2 columns) */
+@media (min-width: 640px) {
+    .aboutdev {
+        width: 50%; /* Float logic: 50% = 2 items per row */
+    }
+}
+
+/* Desktop/Medium Screens (3 columns) */
+@media (min-width: 768px) {
+    .aboutdev {
+        width: 33.33%; /* Float logic: 33.33% = 3 items per row */
+    }
+}
+
+.learnplatformImg{
+	width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+   
+    margin: 0 auto;    /* 0 top/bottom, Auto left/right = Centers the box */
+}
+
+.learnlist{
+	list-style:none;
+}
